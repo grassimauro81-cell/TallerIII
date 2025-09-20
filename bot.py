@@ -30,7 +30,7 @@ SYSTEM_PROMPT = (
 def clasificar_con_ia(texto: str):
     prompt = f'Texto del alumno:\n"""{texto}"""'
     resp = client.chat.completions.create(
-        model="gpt-4o-mini",
+        model="gpt-3.5-turbo",
         messages=[{"role": "system", "content": SYSTEM_PROMPT},
                   {"role": "user", "content": prompt}],
         temperature=0
